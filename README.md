@@ -32,10 +32,6 @@ I enjoy the point where hardware meets software: reading sensors, controlling de
 
 Internships and entry-level roles in embedded systems, IoT and digital design.
 
-## 📫 Contact
-
-- Email: your-email@example.com
-- LinkedIn: # Hi, I'm Praveen S 👋
 
 **Final-year ECE student | Embedded Systems · IoT · Digital Design**
 
@@ -71,6 +67,6 @@ Internships and entry-level roles in embedded systems, IoT and digital design.
 
 ## 📫 Contact
 
-- Email: your-email@example.com
+- Email: sangeethasakthivel51@gmail.com
 - LinkedIn:www.linkedin.com/in/S~Praveen
 
